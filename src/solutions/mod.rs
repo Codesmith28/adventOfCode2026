@@ -2,6 +2,7 @@ pub mod d1;
 pub mod d2;
 pub mod d3;
 pub mod d4;
+pub mod d5;
 
 pub trait Solution {
     fn solve(&self, input: &[String]);
@@ -13,6 +14,7 @@ pub fn get_solution(day: u8) -> Option<Box<dyn Solution>> {
         2 => Some(Box::new(d2::Day)),
         3 => Some(Box::new(d3::Day)),
         4 => Some(Box::new(d4::Day)),
+        5 => Some(Box::new(d5::Day)),
         _ => None,
     }
 }
